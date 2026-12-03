@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hojayira Scents — Luxury Fragrances</title>
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Header / Navbar (Without search or cart icons) -->
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo-container">
+        <span class="logo-title">Hojayira</span>
+        <span class="logo-sub">SCENTS</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="#featured">Featured</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="products.html">All Products</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- 1. Hero Section -->
+  <section class="hero-section">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <h1 class="hero-title">Hojayira</h1>
+        <span class="hero-subtitle">— SCENTS —</span>
+        <h2 class="hero-tagline">More Than a Fragrance,<br>A Signature</h2>
+        <p class="hero-desc">Immerse yourself in rare botanicals and exquisite essences curated for timeless distinction
+          and captivating luxury.</p>
+        <a href="products.html" class="hero-btn">
+          Shop the Collection <span>→</span>
+        </a>
+      </div>
+      <div class="hero-image-wrapper">
+        <div class="hero-image-frame">
+          <img src="images/hero_perfume_burgundy.jpg" alt="Royal Bloom Fragrance">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Featured Products Section -->
+  <section id="featured" class="featured-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Curated Selection</span>
+        <h2 class="section-title">Featured Fragrances</h2>
+        <p class="section-desc">Explore our most celebrated artisanal creations, blended by master perfumers to capture
+          enduring elegance.</p>
+      </div>
+
+      <div class="products-grid">
+        <!-- Card 1 -->
+        <div class="product-card">
+          <span class="card-badge">Best Seller</span>
+          <button class="wishlist-btn" title="Save to wishlist">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+              </path>
+            </svg>
+          </button>
+          <a href="product-details.html?id=1" class="product-thumb">
+            <img src="images/hero_perfume_burgundy.jpg" alt="Royal Bloom (Signature)">
+          </a>
+          <div class="product-rating">
+            <span class="stars">★★★★★</span> (4.8) · 128 Reviews
+          </div>
+          <h3 class="product-title"><a href="product-details.html?id=1">Royal Bloom (Signature)</a></h3>
+          <div class="product-price">2,450 EGP</div>
+          <a href="product-details.html?id=1" class="add-to-cart-btn">View Details</a>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="product-card">
+          <span class="card-badge">Exclusive Set</span>
+          <button class="wishlist-btn" title="Save to wishlist">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+              </path>
+            </svg>
+          </button>
+          <a href="product-details.html?id=2" class="product-thumb">
+            <img src="images/perfume-2.jpg" alt="Hojayira VIP Luxury Gift Box">
+          </a>
+          <div class="product-rating">
+            <span class="stars">★★★★★</span> (5.0) · 98 Reviews
+          </div>
+          <h3 class="product-title"><a href="product-details.html?id=2">Hojayira VIP Luxury Gift Box</a></h3>
+          <div class="product-price">3,850 EGP</div>
+          <a href="product-details.html?id=2" class="add-to-cart-btn">View Details</a>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="product-card">
+          <span class="card-badge">Sweet Gourmand</span>
+          <button class="wishlist-btn" title="Save to wishlist">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+              </path>
+            </svg>
+          </button>
+          <a href="product-details.html?id=3" class="product-thumb">
+            <img src="images/perfume-3.jpg" alt="Kayali & Yara Sweet Trio">
+          </a>
+          <div class="product-rating">
+            <span class="stars">★★★★★</span> (4.9) · 86 Reviews
+          </div>
+          <h3 class="product-title"><a href="product-details.html?id=3">Kayali & Yara Sweet Trio</a></h3>
+          <div class="product-price">3,200 EGP</div>
+          <a href="product-details.html?id=3" class="add-to-cart-btn">View Details</a>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="product-card">
+          <span class="card-badge">Haute Couture</span>
+          <button class="wishlist-btn" title="Save to wishlist">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+              </path>
+            </svg>
+          </button>
+          <a href="product-details.html?id=4" class="product-thumb">
+            <img src="images/perfume-4.jpg" alt="Viktor & Rolf Bonbon EDP">
+          </a>
+          <div class="product-rating">
+            <span class="stars">★★★★☆</span> (4.7) · 62 Reviews
+          </div>
+          <h3 class="product-title"><a href="product-details.html?id=4">Viktor & Rolf Bonbon EDP</a></h3>
+          <div class="product-price">2,850 EGP</div>
+          <a href="product-details.html?id=4" class="add-to-cart-btn">View Details</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. About Section (Integrated) -->
+  <section id="about" class="about-section">
+    <div class="container about-grid">
+      <div class="about-image-card">
+        <img src="images/image.png" alt="Our Craft & Heritage">
+      </div>
+
+      <div class="about-story">
+        <span class="section-tag">Our Heritage & Craft</span>
+        <h3>About Hojayira — A Journey of Elegance & Passion</h3>
+        <p>Hojayira Scents was born from a simple belief: that fragrance is more than just a scent — it's a feeling, a
+          memory, and an indelible part of who you are.</p>
+        <p>We craft luxurious perfumes with the world's finest ingredients, blending time-honored artisanal perfumery
+          with modern elegance. Each creation is formulated to radiate confidence and beauty.</p>
+
+        <div class="about-features">
+          <div class="feature-item">
+            <div class="feature-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 3h12l4 6-10 13L2 9z"></path>
+                <path d="M11 3v19"></path>
+                <path d="M2 9h20"></path>
+              </svg>
+            </div>
+            <div class="feature-text">
+              <h4>Luxury Quality</h4>
+              <p>Masterfully crafted using world-renowned oils and botanical extracts.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <div class="feature-text">
+              <h4>Long-Lasting</h4>
+              <p>Concentrated Eau de Parfum formulas radiating for over 18 hours.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 4 13C4 7 11 3 20 3c0 9-4 16-9 17Z"></path>
+                <path d="M4 13c7 0 12-4 15-8"></path>
+              </svg>
+            </div>
+            <div class="feature-text">
+              <h4>Pure Ingredients</h4>
+              <p>Sustainably harvested botanicals without harsh synthetic chemicals.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 12 20 22 4 22 4 12"></polyline>
+                <rect x="2" y="7" width="20" height="5"></rect>
+                <line x1="12" y1="22" x2="12" y2="7"></line>
+                <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"></path>
+                <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path>
+              </svg>
+            </div>
+            <div class="feature-text">
+              <h4>Artisanal Bottles</h4>
+              <p>Heavyweight crystal glass vessels with signature gold accents.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Contact Section (Integrated) -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get in Touch</span>
+        <h2 class="section-title">Contact Our Concierge</h2>
+        <p class="section-desc">Have an inquiry or seek a bespoke fragrance consultation? Our private consultants are
+          here to assist you.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Form -->
+        <div class="contact-form-card">
+          <form onsubmit="event.preventDefault(); alert('Thank you! Your message has been received.');">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Full Name</label>
+                <input type="text" class="form-input" placeholder="Ahmed Hassan" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Email Address</label>
+                <input type="email" class="form-input" placeholder="ahmed@example.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Subject</label>
+              <input type="text" class="form-input" placeholder="Fragrance Inquiry or Bespoke Order">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Message</label>
+              <textarea class="form-textarea"
+                placeholder="How may our fragrance concierge assist you today?"></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Send Message →</button>
+          </form>
+        </div>
+
+        <!-- Info Card -->
+        <div class="contact-info-card">
+          <div>
+            <h3>Hojayira Flagship Boutique</h3>
+            <p>Experience our entire library of scents in an opulent, private fragrance lounge.</p>
+
+            <ul class="info-list">
+              <li class="info-item">
+                <div class="info-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div class="info-item-text">
+                  <strong>Boutique Address</strong>
+                  <span>74 El-Thawra Avenue, Heliopolis, Cairo, Egypt</span>
+                </div>
+              </li>
+              <li class="info-item">
+                <div class="info-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                    </path>
+                  </svg>
+                </div>
+                <div class="info-item-text">
+                  <strong>Private Concierge & WhatsApp</strong>
+                  <span><a href="https://wa.me/201021709254" target="_blank" style="color: inherit;">+20 102 170
+                      9254</a> / <a href="tel:+201021876304" style="color: inherit;">01021876304</a></span>
+                </div>
+              </li>
+              <li class="info-item">
+                <div class="info-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </div>
+                <div class="info-item-text">
+                  <strong>Client Relations</strong>
+                  <span>concierge@hojayira-scents.com</span>
+                </div>
+              </li>
+              <li class="info-item">
+                <div class="info-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                </div>
+                <div class="info-item-text">
+                  <strong>Visiting Hours</strong>
+                  <span>Daily: 11:00 AM – 10:00 PM</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (Clean & Minimal Luxury) -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1: Brand & Social -->
+        <div class="footer-brand">
+          <a href="index.html" class="logo-container" style="display: inline-block; text-decoration: none; margin-bottom: 8px;">
+            <span class="logo-title" style="color: var(--white); font-size: 24px;">Hojayira</span>
+            <span class="logo-sub" style="color: var(--gold-accent); display: block; letter-spacing: 4px; font-size: 11px;">SCENTS</span>
+          </a>
+          <p style="color: #D6BDC2; font-size: 13px; margin: 0 0 16px;">Collection of Luxury Fragrances</p>
+          <div class="footer-social-links">
+            <a href="https://instagram.com/hojayira_scents" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="Instagram">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <a href="https://facebook.com/HojayiraScents" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="Facebook">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+            <a href="https://wa.me/201021709254" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="WhatsApp">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Col 2: Navigation -->
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#featured">Featured</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="products.html">All Products</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Customer Care -->
+        <div class="footer-col">
+          <h4>Customer Care</h4>
+          <ul class="footer-links">
+            <li><a href="javascript:void(0)" onclick="openCareModal('shipping')">Shipping Policy</a></li>
+            <li><a href="javascript:void(0)" onclick="openCareModal('returns')">Return & Refund</a></li>
+            <li><a href="javascript:void(0)" onclick="openCareModal('track')">Track Order</a></li>
+            <li><a href="javascript:void(0)" onclick="openCareModal('faq')">FAQ & Support</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 Hojayira Scents. All rights reserved.</div>
+        <div class="payment-badges">
+          <span class="payment-badge-pill">VISA</span>
+          <span class="payment-badge-pill">MASTERCARD</span>
+          <span class="payment-badge-pill">PAYPAL</span>
+          <span class="payment-badge-pill">APPLE PAY</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Customer Care Modal -->
+  <div id="care-modal" class="care-modal-overlay" onclick="closeCareModalOnOverlay(event)">
+    <div class="care-modal-card">
+      <div class="care-modal-header">
+        <h3 class="care-modal-title">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          </svg>
+          <span id="care-modal-heading">Shipping & Delivery Policy</span>
+        </h3>
+        <button class="care-modal-close" onclick="closeCareModal()" title="Close">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="care-modal-nav">
+        <button class="care-tab-btn active" data-tab="shipping" onclick="switchCareTab('shipping')">Shipping
+          Policy</button>
+        <button class="care-tab-btn" data-tab="returns" onclick="switchCareTab('returns')">Return & Refund</button>
+        <button class="care-tab-btn" data-tab="track" onclick="switchCareTab('track')">Track Order</button>
+        <button class="care-tab-btn" data-tab="faq" onclick="switchCareTab('faq')">FAQ & Support</button>
+        <button class="care-tab-btn" data-tab="privacy" onclick="switchCareTab('privacy')">Privacy Policy</button>
+      </nav>
+
+      <div class="care-modal-body">
+        <!-- Tab 1: Shipping Policy -->
+        <div id="care-shipping" class="care-tab-content active">
+          <h4
+            style="font-family: var(--font-serif); font-size: 18px; margin-bottom: 12px; color: var(--burgundy-dark);">
+            White Glove Fragrance Delivery</h4>
+          <p>Every bottle from Hojayira Scents is nestled in shock-absorbent thermal velvet wrapping to shield rare oils
+            from temperature shifts during transit.</p>
+          <div class="care-feature-box">
+            <strong>Delivery Timelines:</strong>
+            <ul style="margin: 8px 0 0 18px;">
+              <li><strong>Cairo & Giza:</strong> Next-day express delivery (within 24 hours).</li>
+              <li><strong>Alexandria & Delta:</strong> 2–3 business days.</li>
+              <li><strong>Upper Egypt & Coast:</strong> 3–4 business days.</li>
+            </ul>
+          </div>
+          <p><strong>Complimentary Delivery:</strong> Orders exceeding 2,000 EGP receive automatic free insured delivery.</p>
+        </div>
+
+        <!-- Tab 2: Return & Refund -->
+        <div id="care-returns" class="care-tab-content">
+          <h4
+            style="font-family: var(--font-serif); font-size: 18px; margin-bottom: 12px; color: var(--burgundy-dark);">
+            14-Day Boutique Guarantee</h4>
+          <p>We stand behind the authenticity and prestige of our formulations. If you are not completely enchanted with
+            your selection, we offer a hassle-free exchange or full refund within 14 days of receipt.</p>
+          <div class="care-feature-box">
+            <strong>Return Conditions:</strong>
+            <ul style="margin: 8px 0 0 18px;">
+              <li>Items must remain in original luxury packaging with seal unbroken.</li>
+              <li>Discovery sets and decant sample vials are eligible for exchange if damaged in transit.</li>
+              <li>Refunds are processed to the original payment method within 3–5 business days.</li>
+            </ul>
+          </div>
+          <p>To initiate a return, contact our concierge on WhatsApp: <a href="https://wa.me/201021709254"
+              target="_blank" style="color: var(--burgundy-dark); font-weight: 600;">+20 102 170 9254</a>.</p>
+        </div>
+
+        <!-- Tab 3: Track Order -->
+        <div id="care-track" class="care-tab-content">
+          <h4 style="font-family: var(--font-serif); font-size: 18px; margin-bottom: 8px; color: var(--burgundy-dark);">
+            Live Order Tracking</h4>
+          <p>Enter your Order ID (found in your confirmation message, e.g. <code>HOJ-8492</code> or <code>1024</code>)
+            to track your delivery.</p>
+          <div class="track-form-group">
+            <input type="text" id="track-order-input" class="track-input" placeholder="e.g. HOJ-8492 or phone number">
+            <button type="button" class="track-btn" onclick="simulateTracking()">Track Now</button>
+          </div>
+          <div id="tracking-result-box" class="tracking-result">
+            <div
+              style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--rose-border); padding-bottom: 8px; margin-bottom: 12px;">
+              <div><strong>Status:</strong> <span id="track-status-text" style="color: #2b8a3e; font-weight: 600;">Out
+                  for Delivery</span></div>
+              <div style="font-size: 12px; color: var(--text-muted);">Carrier: Hojayira Express</div>
+            </div>
+            <p id="track-detail-text" style="font-size: 13px; margin-bottom: 12px;">Your package is in the courier van
+              scheduled for delivery today.</p>
+            <div class="tracking-timeline">
+              <div class="tracking-step done">
+                <div class="step-dot">✓</div>
+                <span>Confirmed</span>
+              </div>
+              <div class="tracking-step done">
+                <div class="step-dot">✓</div>
+                <span>Handcrafted</span>
+              </div>
+              <div class="tracking-step done">
+                <div class="step-dot">🚚</div>
+                <span>In Transit</span>
+              </div>
+              <div class="tracking-step">
+                <div class="step-dot">📦</div>
+                <span>Delivered</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 4: FAQ & Support -->
+        <div id="care-faq" class="care-tab-content">
+          <h4
+            style="font-family: var(--font-serif); font-size: 18px; margin-bottom: 12px; color: var(--burgundy-dark);">
+            Frequently Asked Questions</h4>
+          <div style="margin-bottom: 14px;">
+            <strong>Q: Are your perfumes original and authentic?</strong>
+            <p style="margin-top: 4px; color: var(--text-muted);">Yes. We source verified authentic concentrates and
+              designer flacons directly, hand-inspected by perfumer Hojayira Ibrahim.</p>
+          </div>
+          <div style="margin-bottom: 14px;">
+            <strong>Q: How long does the fragrance last?</strong>
+            <p style="margin-top: 4px; color: var(--text-muted);">Our formulations have an oil concentration of 25%–35%
+              (Extrait & Eau de Parfum), ensuring a projection of 8–14 hours on skin and days on fabric.</p>
+          </div>
+          <div style="margin-bottom: 14px;">
+            <strong>Q: Can I create a bespoke gift box?</strong>
+            <p style="margin-top: 4px; color: var(--text-muted);">Absolutely! Chat directly with us on WhatsApp (+20 102
+              170 9254) to choose custom bottles, ribbon colors, and engraved plaques.</p>
+          </div>
+        </div>
+
+        <!-- Tab 5: Privacy Policy -->
+        <div id="care-privacy" class="care-tab-content">
+          <h4
+            style="font-family: var(--font-serif); font-size: 18px; margin-bottom: 12px; color: var(--burgundy-dark);">
+            Client Confidentiality & Privacy</h4>
+          <p>At Hojayira Scents, client privacy is sacred. We enforce banking-grade 256-bit encryption on all payment
+            and checkout transactions.</p>
+          <div class="care-feature-box">
+            <ul style="margin: 0 0 0 18px;">
+              <li>Your personal contact information is never shared or sold to marketing aggregators.</li>
+              <li>Addresses are retained solely for courier fulfillment and warranty purposes.</li>
+              <li>You may request complete record deletion at any time by messaging concierge support.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Smooth Scrollspy to highlight active nav link on scroll
+    document.addEventListener('DOMContentLoaded', () => {
+      const navLinks = document.querySelectorAll('.nav-links a');
+      const sections = [
+        { id: 'index.html', el: document.querySelector('.hero-section') },
+        { id: '#featured', el: document.getElementById('featured') },
+        { id: '#about', el: document.getElementById('about') },
+        { id: '#contact', el: document.getElementById('contact') }
+      ];
+
+      function onScroll() {
+        const scrollPosition = window.scrollY + 160;
+        let currentId = 'index.html';
+
+        for (let i = 0; i < sections.length; i++) {
+          const sec = sections[i];
+          if (sec.el && sec.el.offsetTop <= scrollPosition) {
+            currentId = sec.id;
+          }
+        }
+
+        navLinks.forEach(link => {
+          const href = link.getAttribute('href');
+          if (href === currentId) {
+            link.classList.add('active');
+          } else if (href.startsWith('#') || href === 'index.html') {
+            link.classList.remove('active');
+          }
+        });
+      }
+
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    });
+
+    // Customer Care Modal functions
+    function openCareModal(tabName) {
+      const modal = document.getElementById('care-modal');
+      if (modal) {
+        modal.classList.add('active');
+        document.body.style.overflow = 'hidden';
+        switchCareTab(tabName || 'shipping');
+      }
+    }
+
+    function closeCareModal() {
+      const modal = document.getElementById('care-modal');
+      if (modal) {
+        modal.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+    }
+
+    function closeCareModalOnOverlay(e) {
+      if (e.target && e.target.id === 'care-modal') {
+        closeCareModal();
+      }
+    }
+
+    function switchCareTab(tabId) {
+      document.querySelectorAll('.care-tab-btn').forEach(b => {
+        b.classList.toggle('active', b.getAttribute('data-tab') === tabId);
+      });
+      document.querySelectorAll('.care-tab-content').forEach(c => {
+        c.classList.remove('active');
+      });
+      const activeContent = document.getElementById('care-' + tabId);
+      if (activeContent) activeContent.classList.add('active');
+
+      const titles = {
+        'shipping': 'Shipping & Delivery Policy',
+        'returns': 'Return & Refund Policy',
+        'track': 'Track Your Order',
+        'faq': 'Frequently Asked Questions',
+        'privacy': 'Privacy & Security Policy'
+      };
+      const heading = document.getElementById('care-modal-heading');
+      if (heading && titles[tabId]) heading.textContent = titles[tabId];
+    }
+
+    function simulateTracking() {
+      const input = document.getElementById('track-order-input');
+      const box = document.getElementById('tracking-result-box');
+      if (!input || !box) return;
+      const val = input.value.trim();
+      if (!val) {
+        alert('Please enter your Order ID or Phone number.');
+        input.focus();
+        return;
+      }
+      box.style.display = 'block';
+      const statusText = document.getElementById('track-status-text');
+      const detailText = document.getElementById('track-detail-text');
+      if (statusText) statusText.textContent = 'Out for Delivery (Order #' + (val.toUpperCase()) + ')';
+      if (detailText) detailText.textContent = 'Package is with Hojayira Express courier. Expected delivery: Today by 6:00 PM.';
+    }
+  </script>
+</body>
+
+</html>
